@@ -1,0 +1,67 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+h1{
+    text-align: center;
+    position: relative;
+    top: 60px;
+    font-size: 60px;
+}
+
+.calculator{
+    width: 30vw;   
+    height: 70vh;
+    border: 1px solid #ccc;
+    margin: auto;
+    position: relative;
+    top: 100px;
+    display: grid;
+    gap: 8px;
+    padding: 24px;
+    background-color: rgb(46, 43, 43);
+}
+
+.form-grp{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.form-grp button{
+    width: 25%;
+    font-weight: 600;
+    font-size: 25px;
+    outline: none;
+    border: none;
+}
+
+.form-grp button:hover{
+    cursor: pointer;
+    background-color: rgb(182, 182, 182);
+    transition: 0.2s;
+    
+}
+
+.form-grp .Eval{
+    background-color: rgb(66, 167, 249);
+}
+
+.form-grp .Eval:hover{
+    color: white;
+    background-color: rgb(82, 174, 255);
+    transition: 0.3s;
+}
+
+.form-grp input{
+    background-color: #ecf978;
+    width: 100%;
+    outline: none;
+    border: 1px solid #ccc;
+    font-size: 40px;
+    text-align: end;
+    font-weight: 700;
+    padding-right: 10px;
+}
